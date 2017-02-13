@@ -14,6 +14,18 @@ git push origin --delete [branchname] <br>
 git push origin [localbranchname]:[remotebranchname] <br>
 8. Clean dead branches out of origin: <br>
 git remote prune origin <br>
-<br>
+
+9. Add tag to branch: <br>
+git tag archive/[branchname] [branchname]
+10. Check that new tag has been added locally: <br>
+git tag
+11. Push tag to archive: <br>
+git push --tags <br>
+or git push origin [tagname]
+12. Delete branch remotely: <br>
+git push origin --delete [branchname] <br> <br>
+To recover an archived branch: <br>
+git checkout -b [branchname] archive/[branchname]
+<br><br>
 also see: https://github.com/frc1678/robot-2015/wiki/How-to-Archive-a-Git-Branch
 
