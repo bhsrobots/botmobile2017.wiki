@@ -1,3 +1,7 @@
+Follow the instructions on this site to install eclipse: <br>
+http://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java <br> 
+<br>
+
 Download the github desktop client <br>
 https://desktop.github.com/ <br>
 <br>
