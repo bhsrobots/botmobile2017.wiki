@@ -15,5 +15,7 @@ The project should show up within eclipse. If you right click on the project nam
 Follow the instructions on this site to install eclipse: <br>
 http://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java <br> 
 <br>
+Add a JAVA_HOME environment variable that points to C:\Program Files\Java\jdk1.8.0_121 <br>
+
 Install the TalonSRX CAN libraries <br>
 http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources
