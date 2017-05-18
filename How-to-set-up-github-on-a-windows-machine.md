@@ -1,5 +1,6 @@
 Download the github desktop client <br>
 https://desktop.github.com/ <br>
+(note - the download at the top of the page, as of 5/18/2017, is a beta that doesn't include git shell. scroll down to the non beta version) <br>
 <br>
 
 Open git shell <br>
